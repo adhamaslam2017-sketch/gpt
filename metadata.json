@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Image Similarity Finder",
+  "description": "Reverse search social media platforms for uploaded images, analyze visual similarity, rank matching posts, and trace original sources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
